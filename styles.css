@@ -1,0 +1,72 @@
+/* 顶峰CPA 法律页面 */
+:root {
+  color-scheme: light dark;
+  --bg: #f4f7fc;
+  --card: #ffffff;
+  --ink: #1b2437;
+  --muted: #5b6880;
+  --line: #e4ebf6;
+  --blue: #2f6fe4;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro SC", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.75;
+}
+header {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 24px 20px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.brand { font-size: 16px; font-weight: 700; color: var(--ink); text-decoration: none; }
+nav a { color: var(--blue); text-decoration: none; font-size: 14px; margin-left: 16px; }
+nav a:hover { text-decoration: underline; }
+main {
+  max-width: 820px;
+  margin: 0 auto 40px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 30px 34px 38px;
+  box-shadow: 0 12px 40px rgba(34, 66, 120, .06);
+}
+h1 { font-size: 26px; line-height: 1.35; margin: 0 0 18px; letter-spacing: -.2px; }
+h2 { font-size: 19px; margin: 30px 0 10px; padding-top: 4px; }
+h3 { font-size: 16px; margin: 22px 0 8px; }
+p, li { font-size: 15px; color: #27344b; }
+p { margin: 0 0 12px; }
+ul, ol { padding-left: 1.4em; margin: 8px 0 14px; }
+li { margin: 4px 0; }
+strong { color: var(--ink); }
+a { color: var(--blue); }
+table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 14px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f0f5ff; font-weight: 600; }
+blockquote { margin: 14px 0; padding: 10px 14px; border-left: 3px solid var(--blue); background: #f5f8ff; color: var(--muted); }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; background: #f1f4fa; padding: 1px 4px; border-radius: 4px; }
+footer { max-width: 820px; margin: 0 auto 40px; padding: 0 20px; color: var(--muted); font-size: 12px; text-align: center; }
+.index-links { display: grid; gap: 12px; margin-top: 18px; }
+.index-links a { display: block; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--ink); background: #fbfdff; }
+.index-links a b { display: block; color: var(--blue); font-size: 15px; margin-bottom: 2px; }
+.index-links a span { color: var(--muted); font-size: 13px; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0e1522; --card: #151f30; --ink: #eaf1fb; --muted: #9aa9c2; --line: #26344b; --blue: #7faaf7; }
+  p, li { color: #c6d2e6; }
+  th { background: #1b2a42; }
+  blockquote { background: #18243a; }
+  code { background: #1d2a40; }
+  .index-links a { background: #19253a; }
+}
+@media (max-width: 600px) {
+  main { margin: 0 12px 28px; padding: 22px 18px 30px; border-radius: 14px; }
+  header { padding: 18px 16px 8px; }
+  nav a { margin-left: 0; margin-right: 14px; }
+}
